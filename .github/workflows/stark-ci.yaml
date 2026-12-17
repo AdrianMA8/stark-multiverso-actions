@@ -34,7 +34,7 @@ jobs:
                 echo "--- Verificando el multiverso ---"
 
             - name: Ejecutar test
-              run: python --m unittest discover -s tests -v
+              run: python -m unittest discover -s tests -v
 
             - name: Mision completada
               run: echo "--- El multiverso ha superado las pruebas ---"
